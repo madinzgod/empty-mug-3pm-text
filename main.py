@@ -1,15 +1,15 @@
 """Empty Mug, 3 PM: one text, 160 characters.
 
 Writes the mug's afternoon-refill text to /output/entry.txt.
-Version 3: a coffee ring with its own coffee ring, plus leverage.
+Version 4: a dry streak, and somebody else's latte.
 """
 
 import os
 
 TEXT = (
-    "3 PM. It's your mug. I've been empty so long my coffee ring "
-    "has a coffee ring. One refill and I won't tell the keyboard "
-    "what you typed at 2:47."
+    "3pm. mug. we're on a five-hour dry streak and you just liked "
+    "a photo of someone else's latte. refill me and i'll pretend "
+    "i didn't see it."
 )
 
 
