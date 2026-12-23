@@ -1,14 +1,15 @@
 """Empty Mug, 3 PM: one text, 160 characters.
 
 Writes the mug's afternoon-refill text to /output/entry.txt.
-Version 1: the cactus comparison.
+Version 2: staring stopped working, the sun moved in.
 """
 
 import os
 
 TEXT = (
-    "3:00 PM. Your mug. You refilled your water bottle twice and "
-    "called it hydration. I'm ceramic, not a cactus. Coffee. Now. Please."
+    "It's 3 PM and your mug is texting because staring stopped "
+    "working at noon. I'm so empty the afternoon sun is using me "
+    "as a sundial. Refill?"
 )
 
 
